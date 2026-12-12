@@ -105,7 +105,7 @@ Aplicación web MVC para la administración de instituciones preparatorias para 
 
 **Funcionalidades principales:**
 - Control de acceso basado en roles (admin, docente, estudiante) con Spring Security 6
-- Gestión de asistencias, simulacros en PDF y materiales de estudio
+- Gestión de asistencias, carga de resultados de simulacros en PDF y materiales de estudio
 - Logs de auditoría y cierre automático de instituciones con tareas programadas
 - Internacionalización en 4 idiomas: español, inglés, francés e italiano
 - Base de datos PostgreSQL gestionada con Hibernate / Spring Data JPA
