@@ -118,7 +118,7 @@ MVP de trazabilidad de cacao para una asociación del Huila, hecho en equipo en 
 **Funcionalidades principales:**
 - Recepción de lotes, transformaciones y venta, con una ficha pública con código QR por lote
 - Control de inventario, alertas, balance económico y registro de auditoría
-- API REST en Spring Boot con JWT y una interfaz en React con Tailwind CSS (mi rol: frontend e integración)
+- API REST en Spring Boot con JWT y una interfaz en React con Tailwind CSS, desarrolladas entre dos compañeros que trabajaron en todas las capas
 
 ### Convite
 
