@@ -90,7 +90,7 @@ http://localhost:8080
 |---|---|---|
 | 01 | **Sobre mí** | Presentación personal y estadísticas clave |
 | 02 | **Habilidades** | Stack tecnológico agrupado por categoría |
-| 03 | **Proyecto** | Proyectos destacados — Sistema de Gestión ICFES, Ping Pong Tracker y Autofoco |
+| 03 | **Proyectos** | Proyectos destacados — Sistema de Gestión ICFES, Cacao con historia, Convite, Sportify, Ping Pong Tracker y Autofoco |
 | 04 | **Educación** | Formación académica — Universidad Surcolombiana |
 | 05 | **Contacto** | Email y GitHub |
 | 06 | **Descarga CV** | Botón para descargar la hoja de vida en PDF |
@@ -110,6 +110,33 @@ Aplicación web MVC para la administración de instituciones preparatorias para 
 - Internacionalización en 4 idiomas: español, inglés, francés e italiano
 - Base de datos PostgreSQL gestionada con Hibernate / Spring Data JPA
 - Aplicación contenerizada con Docker para un entorno de despliegue reproducible
+
+### Cacao con historia
+
+MVP de trazabilidad de cacao para una asociación del Huila, hecho en equipo en el II Hackathon de Programación de la Universidad Surcolombiana (octubre de 2026), donde obtuvo el segundo lugar.
+
+**Funcionalidades principales:**
+- Recepción de lotes, transformaciones y venta, con una ficha pública con código QR por lote
+- Control de inventario, alertas, balance económico y registro de auditoría
+- API REST en Spring Boot con JWT y una interfaz en React con Tailwind CSS (mi rol: frontend e integración)
+
+### Convite
+
+App Android para organizar eventos familiares, con una vista web donde los invitados confirman su asistencia. Proyecto final de Dispositivos Móviles.
+
+**Funcionalidades principales:**
+- Invitaciones por WhatsApp con código QR y confirmaciones en tiempo real
+- Backend en Supabase con Row Level Security y funciones RPC
+- Registro de llegadas con lector QR que funciona sin conexión
+
+### Sportify
+
+Sitio web de un local deportivo en Neiva para reservar canchas, organizar torneos y consultar reservas con código QR. Proyecto final de Lenguajes para la Web.
+
+**Funcionalidades principales:**
+- Asistente conversacional con Gemini y function calling, con la clave en una función de servidor de Vercel
+- Estado global con Context y useReducer, persistido en localStorage
+- Animaciones con GSAP y pruebas de componentes con Vitest
 
 ### Ping Pong Tracker
 
